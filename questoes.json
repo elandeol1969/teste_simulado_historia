@@ -1,0 +1,1379 @@
+[
+{
+"enunciado": "Qual era a base da organização política dos Maias, que os diferenciava dos Astecas e Incas?",
+"alternativas": {
+"A": {
+"texto": "Um império unificado e centralizado, governado por um único imperador divino.",
+"explicacao_incorreta": "Esta descrição corresponde à organização política dos Incas, com o Sapa Inca como líder supremo, e não à dos Maias."
+},
+"B": {
+"texto": "Um conjunto de cidades-Estado independentes entre si, cada uma com seu próprio governante.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Uma aliança militar de três grandes cidades que dominavam outras regiões por meio de tributos.",
+"explicacao_incorreta": "Esta era a estrutura do Império Asteca, formado pela Tríplice Aliança entre Tenochtitlán, Texcoco e Tlacopan."
+},
+"D": {
+"texto": "Uma sociedade organizada em 'ayllus', que eram comunidades de parentesco que dividiam terras e recursos.",
+"explicacao_incorreta": "Os 'ayllus' eram a base da organização social Inca, e não da organização política Maia."
+},
+"E": {
+"texto": "Um governo teocrático liderado por sacerdotes que exerciam poder político e religioso sobre todo o território.",
+"explicacao_incorreta": "Embora a religião fosse importante, a estrutura política Maia era descentralizada em cidades-Estado, cada uma com um chefe (halach vinic), e não um governo sacerdotal unificado."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Conforme o texto, 'A organização política dos astecas se diferenciava, da dos maias. Enquanto a sociedade maia era formada por um conjunto de cidades-Estado independentes entre si, a sociedade asteca mantinha o poder político centralizado nas mãos do líder da capital, o qual era responsável por comandar todo o Império.'"
+},
+{
+"enunciado": "Qual era o principal produto comercializado pelos Maias e considerado a base de sua alimentação?",
+"alternativas": {
+"A": {
+"texto": "A batata-doce.",
+"explicacao_incorreta": "Embora cultivassem diversos alimentos, o texto destaca o milho como o principal produto comercializado e base de sua subsistência."
+},
+"B": {
+"texto": "O milho.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "O cacau.",
+"explicacao_incorreta": "O cacau era um produto importante e utilizado como moeda, mas o texto especifica que o milho era o principal produto comercializado para a subsistência."
+},
+"D": {
+"texto": "Peles de animais.",
+"explicacao_incorreta": "Peles de animais, juntamente com pedras preciosas e tecidos, faziam parte das trocas comerciais, mas não eram o produto principal para a subsistência como o milho."
+},
+"E": {
+"texto": "O feijão.",
+"explicacao_incorreta": "O feijão era cultivado, mas o texto enfatiza o milho como o produto principal na economia maia."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto afirma claramente: 'Embora cultivassem muitos alimentos essenciais para sua sobrevivência, como a batata-doce, o principal produto comercializado pelos maias era o milho.'"
+},
+{
+"enunciado": "Os Maias desenvolveram complexos sistemas de contagem de tempo. Como eram chamados os dois principais calendários e qual a sua duração?",
+"alternativas": {
+"A": {
+"texto": "O Tzolkin, com 365 dias, e o Haab, com 260 dias.",
+"explicacao_incorreta": "A associação entre os nomes dos calendários e suas durações está invertida. O Tzolkin tinha 260 dias e o Haab tinha 365 dias (composto de 18 meses de 20 dias mais 5 dias adicionais)."
+},
+"B": {
+"texto": "O Tzolkin, com 260 dias, e o Haab, com 365 dias.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "O calendário religioso, com 18 meses de 20 dias, e o calendário civil, com 260 dias.",
+"explicacao_incorreta": "A descrição do calendário religioso está incorreta. O Haab (civil) tinha 18 meses de 20 dias, e o Tzolkin (religioso) tinha 260 dias."
+},
+"D": {
+"texto": "O calendário solar, com 260 dias, e o calendário lunar, com 365 dias.",
+"explicacao_incorreta": "Os nomes e as durações estão incorretos. O Tzolkin era o calendário religioso e o Haab o civil/solar."
+},
+"E": {
+"texto": "O Quipu, um calendário de nós, e o Haab, com 365 dias.",
+"explicacao_incorreta": "Quipu era um sistema de registro de informações (contabilidade) utilizado pelos Incas, e não um calendário maia."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto explica: 'No calendário religioso, chamado tzolkin, o ano tinha 260 dias; já no calendário civil, haab, o ano tinha 18 meses de 20 dias'. Somando 18 meses de 20 dias, temos 360 dias, mas o Haab era ajustado para 365 dias, o que se aproxima do ano solar."
+},
+{
+"enunciado": "Qual era a localização da capital do Império Asteca, Tenochtitlán, e que vantagem estratégica essa localização oferecia?",
+"alternativas": {
+"A": {
+"texto": "No topo de uma montanha, o que facilitava a defesa contra invasores.",
+"explicacao_incorreta": "Tenochtitlán não foi construída no topo de uma montanha, mas sim em uma ilha no meio de um lago."
+},
+"B": {
+"texto": "Em uma planície costeira, o que favorecia o comércio marítimo.",
+"explicacao_incorreta": "A capital asteca localizava-se no planalto mexicano, uma região interior, e não em uma planície costeira."
+},
+"C": {
+"texto": "Em uma ilha no meio do lago Texcoco, o que oferecia proteção natural contra invasões.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Em meio a uma densa floresta, o que dificultava o acesso de inimigos.",
+"explicacao_incorreta": "A localização era em um lago no planalto mexicano, e não em uma floresta densa."
+},
+"E": {
+"texto": "Em um vale desértico, o que exigiu a criação de complexos sistemas de irrigação.",
+"explicacao_incorreta": "A cidade foi construída em um lago, um ambiente com abundância de água, e não em um deserto."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 49 descreve: 'Fundado por volta do século XIV, o Império Asteca era composto de uma rede de povos falantes do idioma náuatle... Localizados na região montanhosa do planalto mexicano, os astecas... estabeleceram sua capital, Tenochtitlán, em uma ilha no meio do lago Texcoco. Essa localização estratégica oferecia proteção natural contra invasões e facilitava o controle comercial das rotas terrestres e fluviais.'"
+},
+{
+"enunciado": "Qual era a principal motivação para a expansão militar asteca e a obtenção de prisioneiros de guerra?",
+"alternativas": {
+"A": {
+"texto": "A necessidade de obter mais terras para a agricultura e a pecuária.",
+"explicacao_incorreta": "Embora a agricultura fosse fundamental, a principal motivação citada para a guerra era a obtenção de prisioneiros para rituais."
+},
+"B": {
+"texto": "A busca por novas rotas comerciais para o Oceano Pacífico.",
+"explicacao_incorreta": "A expansão visava o domínio sobre outros povos e a obtenção de tributos e prisioneiros, não especificamente a busca por rotas para o Pacífico."
+},
+"C": {
+"texto": "A aliança com os colonizadores europeus para dominar outros povos.",
+"explicacao_incorreta": "A expansão militar asteca ocorreu antes da chegada dos europeus. Posteriormente, os europeus se aliaram a inimigos dos astecas para conquistá-los."
+},
+"D": {
+"texto": "A obtenção de prisioneiros de guerra para os rituais religiosos, especialmente para os sacrifícios humanos.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "A necessidade de escravizar outros povos para trabalhar nas construções dos templos e pirâmides.",
+"explicacao_incorreta": "Embora houvesse escravidão, o texto destaca os sacrifícios humanos como a principal motivação para a obtenção de prisioneiros de guerra."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "Na página 49, o texto informa: 'A principal motivação para a expansão militar era a obtenção de prisioneiros de guerra para os rituais religiosos, especialmente para os sacrifícios humanos.'"
+},
+{
+"enunciado": "Como estava organizada a sociedade asteca?",
+"alternativas": {
+"A": {
+"texto": "De maneira igualitária, sem distinção de classes sociais.",
+"explicacao_incorreta": "A sociedade asteca era altamente hierarquizada, com o imperador no topo e diferentes classes sociais abaixo dele."
+},
+"B": {
+"texto": "Em um sistema de castas, onde a posição social era definida pelo nascimento e imutável.",
+"explicacao_incorreta": "Embora hierarquizada, não é descrita como um sistema de castas rígido. Havia diferentes grupos sociais com funções específicas."
+},
+"C": {
+"texto": "De maneira bastante hierarquizada, com o imperador no topo, seguido por nobres, militares e sacerdotes.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Em cidades-Estado autônomas, cada uma com sua própria forma de organização social.",
+"explicacao_incorreta": "Esta descrição se aplica melhor aos Maias. O Império Asteca, embora formado por alianças, tinha uma estrutura social centralizada e hierarquizada sob o imperador."
+},
+"E": {
+"texto": "Organizada em 'calpulli', que eram clãs democráticos onde todas as decisões eram tomadas em conjunto.",
+"explicacao_incorreta": "Os 'calpulli' eram células sociais básicas, mas estavam subordinados a um poder central e a uma hierarquia social, não eram clãs democráticos independentes."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A página 51 descreve a organização social asteca: 'Por se tratar de um Império centralizado, a sociedade asteca se organizava de maneira bastante hierarquizada. No topo da hierarquia estava o imperador... Abaixo dele estavam seus subordinados: funcionários do governo, líderes militares, sacerdotes e outros grupos sociais.'"
+},
+{
+"enunciado": "Qual era a base da alimentação e da economia asteca, favorecida pela localização geográfica?",
+"alternativas": {
+"A": {
+"texto": "A caça de animais selvagens e a pesca nos rios.",
+"explicacao_incorreta": "A caça e a pesca eram praticadas, mas a base da economia era a agricultura, especificamente o cultivo do milho."
+},
+"B": {
+"texto": "O cultivo do milho.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "A criação de lhamas e alpacas para transporte e obtenção de lã.",
+"explicacao_incorreta": "A criação de lhamas e alpacas era uma característica da economia Inca, na região dos Andes, não dos Astecas no México."
+},
+"D": {
+"texto": "O comércio de pedras preciosas e metais raros.",
+"explicacao_incorreta": "O comércio era uma atividade importante e envolvia produtos valiosos, mas a base da economia e da alimentação era a agricultura do milho."
+},
+"E": {
+"texto": "O cultivo de batata e quinoa em terraços agrícolas.",
+"explicacao_incorreta": "O cultivo em terraços e os produtos como batata e quinoa são característicos da civilização Inca, não da Asteca."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Na página 50, o texto afirma: 'Principalmente em razão da localização geográfica, que favorecia o cultivo desse gênero agrícola, os astecas tinham no milho a base de sua alimentação e de sua economia.'"
+},
+{
+"enunciado": "Além da agricultura, que outra atividade era essencial na economia asteca, ocorrendo em locais movimentados como o mercado de Tlatelolco?",
+"alternativas": {
+"A": {
+"texto": "A produção de cerâmica em larga escala para exportação.",
+"explicacao_incorreta": "A cerâmica era produzida, mas o texto destaca o comércio em feiras e mercados como a atividade essencial mencionada."
+},
+"B": {
+"texto": "A mineração de ouro e prata para o imperador.",
+"explicacao_incorreta": "A joalheria e o uso de metais preciosos existiam, mas a atividade econômica essencial citada, que ocorria em mercados, era o comércio."
+},
+"C": {
+"texto": "A guerra, para a cobrança de tributos das cidades conquistadas.",
+"explicacao_incorreta": "A guerra era fundamental para a expansão e obtenção de tributos, mas o texto da página 50 se refere a uma atividade econômica que ocorria em feiras e mercados."
+},
+"D": {
+"texto": "O comércio.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "A construção de pirâmides e templos para os deuses.",
+"explicacao_incorreta": "A construção era uma atividade importante, mas não é descrita como uma atividade comercial que ocorria em mercados."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "A página 50 destaca: 'O comércio era uma atividade essencial na economia asteca, e as feiras e mercados eram locais movimentados, onde produtos de diferentes regiões eram trocados... No mercado de Tlatelolco eram trocados produtos de diversas cidades que circundavam o Império...'"
+},
+{
+"enunciado": "O desenvolvimento científico e tecnológico dos Astecas estava diretamente relacionado a qual aspecto de sua sociedade?",
+"alternativas": {
+"A": {
+"texto": "Às necessidades do comércio de longa distância.",
+"explicacao_incorreta": "Embora o comércio existisse, o texto relaciona diretamente o desenvolvimento científico às crenças religiosas."
+},
+"B": {
+"texto": "Às suas crenças religiosas.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Às exigências militares para a guerra.",
+"explicacao_incorreta": "A tecnologia militar era importante, mas o texto enfatiza a relação do desenvolvimento científico com a religião, como na construção de templos e pirâmides."
+},
+"D": {
+"texto": "À agricultura e à necessidade de produzir mais alimentos.",
+"explicacao_incorreta": "A agricultura era avançada, mas o texto aponta as crenças religiosas como o principal motor do desenvolvimento científico e tecnológico descrito."
+},
+"E": {
+"texto": "À criação de um sistema de escrita para registrar a história.",
+"explicacao_incorreta": "O desenvolvimento científico (matemático, astronômico) e arquitetônico é o foco, e estava ligado à religião."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Na página 52, o texto explica: 'No caso dos astecas, o desenvolvimento científico e tecnológico estava diretamente relacionado às suas crenças religiosas. Seus grandiosos templos, pirâmides e obras arquitetônicas tinham caráter ritualístico e serviam aos interesses do imperador, principal representante da fé do povo.'"
+},
+{
+"enunciado": "Qual era a característica da sociedade Inca que se estabeleceu entre os séculos XII e XVI e era conhecida como Tahuantinsuyu?",
+"alternativas": {
+"A": {
+"texto": "Era uma sociedade pacífica que se expandiu por meio de alianças comerciais.",
+"explicacao_incorreta": "A expansão Inca envolveu poder militar e a construção de fortalezas, não sendo exclusivamente pacífica."
+},
+"B": {
+"texto": "Era um império de pequena extensão, limitado à região de Cusco.",
+"explicacao_incorreta": "O Império Inca foi o maior da América pré-colombiana, conhecido como Tahuantinsuyu ('Império das Quatro Regiões'), e se expandiu por um vasto território."
+},
+"C": {
+"texto": "Era um império de grande extensão, que construiu uma vasta rede de estradas para conectar o território.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Era uma confederação de cidades-Estado independentes, semelhante aos Maias.",
+"explicacao_incorreta": "Os Incas formaram um império centralizado, governado pelo Sapa Inca, diferente da organização maia."
+},
+"E": {
+"texto": "Era uma sociedade focada no comércio marítimo, com uma grande frota de navios.",
+"explicacao_incorreta": "O Império Inca se desenvolveu principalmente na Cordilheira dos Andes, uma região montanhosa, e sua principal infraestrutura eram as estradas, não frotas de navios."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A página 54 descreve: 'A sociedade inca se estabeleceu entre os séculos XII e XVI, e era conhecida como Tahuantinsuyu, que significa 'Império das Quatro Regiões'. Ao longo de seu período de expansão, os incas construíram uma vasta rede de estradas para conectar o território, ligando montanhas, vales e o litoral.'"
+},
+{
+"enunciado": "Quem era a autoridade máxima no Império Inca e qual era a sua representação?",
+"alternativas": {
+"A": {
+"texto": "Um conselho de sacerdotes que governava coletivamente.",
+"explicacao_incorreta": "O poder era centralizado na figura do Sapa Inca, e não em um conselho."
+},
+"B": {
+"texto": "O Halach Uinic, chefe de cada cidade-Estado.",
+"explicacao_incorreta": "Halach Uinic era o título do governante de uma cidade-Estado Maia, não Inca."
+},
+"C": {
+"texto": "O Sapa Inca, considerado 'filho do Sol' e uma representação divina na Terra.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "O Tlatoani, líder militar e político escolhido pela nobreza.",
+"explicacao_incorreta": "Tlatoani era o título do governante Asteca."
+},
+"E": {
+"texto": "O Curaca, chefe das comunidades locais (ayllus).",
+"explicacao_incorreta": "O Curaca era um chefe local, subordinado à autoridade suprema do Sapa Inca."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "Conforme o texto da página 54: 'No Império Inca existia um líder supremo, que recebia o título de Sapa Inca, cujo significado é 'filho do Sol'. Ele era considerado uma representação divina na Terra e tinha a responsabilidade de ditar os rumos do Império.'"
+},
+{
+"enunciado": "Qual era o principal deus cultuado pelos Incas, do qual o imperador era considerado descendente?",
+"alternativas": {
+"A": {
+"texto": "Viracocha, o deus criador de tudo.",
+"explicacao_incorreta": "Viracocha era um deus importante, considerado o criador, mas o deus principal, associado à divindade do imperador, era o deus Sol, Inti."
+},
+"B": {
+"texto": "Inti, o deus Sol.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Quetzalcóatl, a serpente emplumada.",
+"explicacao_incorreta": "Quetzalcóatl (ou Kukulcán para os Maias) era uma divindade central nas culturas mesoamericanas, como os Astecas, não nos Incas."
+},
+"D": {
+"texto": "Pachamama, a deusa da terra.",
+"explicacao_incorreta": "Pachamama era uma divindade importante, mas o texto especifica que as autoridades incas respeitavam os deuses dos povos dominados, mas obrigavam a adorar o deus Sol, principal divindade."
+},
+"E": {
+"texto": "Huitzilopochtli, o deus da guerra.",
+"explicacao_incorreta": "Huitzilopochtli era o deus patrono dos Astecas (Mexicas)."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto da página 54 afirma: '...as autoridades incas respeitavam os deuses dos povos dominados, embora os obrigassem a adorar o deus Sol, principal divindade cultuada pelos incas...'"
+},
+{
+"enunciado": "Qual era a principal característica da sociedade Maia, que se desenvolveu a partir de aproximadamente 1000 a.C.?",
+"alternativas": {
+"A": {
+"texto": "A formação de um império centralizado e unificado, com capital em Chichén Itzá.",
+"explicacao_incorreta": "A sociedade maia não formou um império unificado, mas se dividia em cidades-Estado independentes."
+},
+"B": {
+"texto": "A divisão em cidades-Estado independentes, que mantinham relações de troca entre si.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "A total ausência de obras arquitetônicas, sendo uma sociedade nômade.",
+"explicacao_incorreta": "Os Maias são conhecidos por suas impressionantes obras arquitetônicas, como as pirâmides que serviam de templos religiosos."
+},
+"D": {
+"texto": "O poder político era exercido por um único líder militar eleito por todas as cidades.",
+"explicacao_incorreta": "O poder era descentralizado. Cada cidade-Estado era comandada por chefes de famílias que se diziam descendentes dos fundadores."
+},
+"E": {
+"texto": "A unificação de todo o território sob o domínio espanhol desde o seu surgimento.",
+"explicacao_incorreta": "A chegada dos europeus e a colonização ocorreram no final do século XV, muito depois do apogeu da civilização maia."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A página 55 descreve a sociedade maia: 'A sociedade maia se dividia em cidades-Estado independentes entre si, mas que compartilhavam aspectos culturais e mantinham relações de troca.'"
+},
+{
+"enunciado": "Como era exercido o poder nas cidades-Estado maias?",
+"alternativas": {
+"A": {
+"texto": "Por um conselho de anciãos eleito democraticamente pela população.",
+"explicacao_incorreta": "O poder não era democrático, mas sim hereditário e concentrado em chefes de famílias consideradas descendentes dos fundadores."
+},
+"B": {
+"texto": "Por um imperador que governava todas as cidades a partir de uma capital.",
+"explicacao_incorreta": "Esta era a forma de governo Inca ou Asteca, não Maia, que era descentralizada."
+},
+"C": {
+"texto": "Eram comandadas por tipos de famílias que se diziam descendentes dos fundadores.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Pelos conquistadores espanhóis, que estabeleceram as cidades-Estado.",
+"explicacao_incorreta": "O sistema de cidades-Estado existia muito antes da chegada dos espanhóis, que levou ao declínio dessa organização."
+},
+"E": {
+"texto": "Por chefes militares que tomavam o poder através da força em cada cidade.",
+"explicacao_incorreta": "O texto indica que os poderes eram passados hereditariamente (de pai para filho), e não tomados pela força a cada geração."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "Conforme a página 55: 'Elas eram comandadas por tipos de famílias que se diziam descendentes dos fundadores. Os chefes das cidades-Estado eram considerados representantes dos deuses na Terra... e seus poderes eram passados hereditariamente, ou seja, de pai para filho.'"
+},
+{
+"enunciado": "Qual o nome do idioma maia cuja obra literária foi declarada Patrimônio Oral e Imaterial da Humanidade pela UNESCO?",
+"alternativas": {
+"A": {
+"texto": "Náuatle.",
+"explicacao_incorreta": "Náuatle era o idioma falado pelos Astecas."
+},
+"B": {
+"texto": "Quéchua.",
+"explicacao_incorreta": "Quéchua era o idioma falado no Império Inca."
+},
+"C": {
+"texto": "Achi.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Tupi-Guarani.",
+"explicacao_incorreta": "Tupi-Guarani é uma família linguística de povos nativos da América do Sul, especialmente do Brasil e Paraguai, não dos Maias."
+},
+"E": {
+"texto": "Hieróglifo.",
+"explicacao_incorreta": "Hieróglifos eram o sistema de escrita dos Maias, não o nome de seu idioma falado."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A página 55 menciona: 'Como celebração da resistência da cultura maia, em 2005 a Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) declarou o Rabinal Achi, obra literária produzida no idioma maia achi, como Patrimônio Oral e Imaterial da Humanidade.'"
+},
+{
+"enunciado": "Qual era a forma de escrita desenvolvida pelos povos Astecas, que utilizava símbolos e glifos?",
+"alternativas": {
+"A": {
+"texto": "Escrita alfabética, com letras representando sons.",
+"explicacao_incorreta": "A escrita asteca não era alfabética, mas sim baseada em imagens e símbolos."
+},
+"B": {
+"texto": "Escrita cuneiforme, feita em tábuas de argila.",
+"explicacao_incorreta": "A escrita cuneiforme foi desenvolvida na Mesopotâmia, não pelos Astecas."
+},
+"C": {
+"texto": "Um sistema de escrita rico em símbolos, com elementos fonéticos, ideográficos e pictogramáticos.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Não desenvolveram nenhuma forma de escrita, utilizando apenas a tradição oral.",
+"explicacao_incorreta": "Os Astecas desenvolveram um sistema de escrita, conforme descrito no texto."
+},
+"E": {
+"texto": "O sistema de quipus, baseado em cordas e nós.",
+"explicacao_incorreta": "O quipu era um sistema de registro utilizado pelos Incas, não pelos Astecas."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A página 53 descreve a escrita asteca: 'Os povos astecas desenvolveram, ainda, um sistema de escrita rico em símbolos e dividido em três tipos: fonético...; ideográfico...; e pictogramático...'"
+},
+{
+"enunciado": "Em que tipo de materiais os povos da região dos Andes, como os Mochicas, os Chimus e os Mixtecas, escreviam e registravam suas crenças?",
+"alternativas": {
+"A": {
+"texto": "Apenas em grandes monumentos de pedra (estelas).",
+"explicacao_incorreta": "Embora monumentos de pedra pudessem ter inscrições, o texto cita uma variedade de outros materiais mais comuns."
+},
+"B": {
+"texto": "Exclusivamente em papiros importados de outras regiões.",
+"explicacao_incorreta": "O papiro é associado ao Egito Antigo. Os povos andinos utilizavam materiais locais."
+},
+"C": {
+"texto": "Em madeiras, cerâmicas, tecidos, ossos e peles de animais, além de papéis.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Em pergaminhos feitos de pele de lhama.",
+"explicacao_incorreta": "O texto menciona peles de animais de forma geral, junto com outros materiais, mas não especifica pergaminhos de lhama."
+},
+"E": {
+"texto": "Não possuíam escrita, registrando tudo em quipus.",
+"explicacao_incorreta": "Embora os Incas usassem quipus, outros povos andinos, como os mencionados, desenvolveram formas de escrita pictográfica e registraram informações em diversos materiais."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 46 afirma: 'Por mais de dois mil anos, povos dessas regiões escreveram em madeiras, cerâmicas, tecidos, ossos, peles de animais e também em papéis, nos quais expressavam suas crenças e visões de mundo...'"
+},
+{
+"enunciado": "Qual era a principal divindade da cultura Mochica, frequentemente representada em seus objetos de cerâmica?",
+"alternativas": {
+"A": {
+"texto": "Viracocha.",
+"explicacao_incorreta": "Viracocha era o deus criador para os Incas."
+},
+"B": {
+"texto": "Inti.",
+"explicacao_incorreta": "Inti era o deus Sol, a principal divindade dos Incas."
+},
+"C": {
+"texto": "Kukulcán.",
+"explicacao_incorreta": "Kukulcán era a 'serpente emplumada', uma importante divindade Maia."
+},
+"D": {
+"texto": "Ai-Apaec.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "Tezcatlipoca.",
+"explicacao_incorreta": "Tezcatlipoca era um dos principais deuses do panteão Asteca."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "A legenda da imagem na página 44 identifica a figura representada na cerâmica Mochica: 'Ai-Apaec, principal divindade da cultura mochica, em utensílio encontrado em um dos sítios arqueológico Huaca de la Luna, no Peru.'"
+},
+{
+"enunciado": "Os povos Chimus, que se desenvolveram entre os séculos X e XV, eram conhecidos por qual habilidade técnica?",
+"alternativas": {
+"A": {
+"texto": "A construção de pirâmides de pedra com encaixes perfeitos.",
+"explicacao_incorreta": "Essa técnica de construção é mais associada aos Incas."
+},
+"B": {
+"texto": "A criação de um calendário solar de 365 dias.",
+"explicacao_incorreta": "O desenvolvimento de calendários precisos é uma característica notável dos Maias e Astecas."
+},
+"C": {
+"texto": "O desenvolvimento de complexas obras hidráulicas e técnicas de trato metalúrgico.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "A invenção de um sistema de escrita hieroglífica completo.",
+"explicacao_incorreta": "A escrita hieroglífica mais desenvolvida na América pré-colombiana foi a dos Maias."
+},
+"E": {
+"texto": "A domesticação da lhama para uso em transporte de cargas pesadas.",
+"explicacao_incorreta": "A domesticação de lhamas foi fundamental para os povos andinos em geral, incluindo os Incas, mas o texto destaca as obras hidráulicas e a metalurgia como características dos Chimus."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A página 44 descreve os Chimus: '...os povos chimus se desenvolveram tecnicamente, promovendo obras hidráulicas complexas, como canais de irrigação e cisternas... e aprimoraram técnicas de trato metalúrgico, sendo capazes de modificar cobre, prata e ouro.'"
+},
+{
+"enunciado": "Os Mixtecas, que chegaram ao território ocupado pelos Zapotecas, deram origem à chamada 'região mixteca'. Qual era uma de suas principais habilidades?",
+"alternativas": {
+"A": {
+"texto": "A construção de estradas que ligavam todo o continente.",
+"explicacao_incorreta": "A vasta rede de estradas foi uma realização do Império Inca."
+},
+"B": {
+"texto": "O trabalho com metais, principalmente o ouro, e o uso de materiais como o jade e a turquesa.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "A criação de chinampas (jardins flutuantes) para a agricultura.",
+"explicacao_incorreta": "As chinampas são uma técnica agrícola característica dos Astecas na região do Lago Texcoco."
+},
+"D": {
+"texto": "O desenvolvimento de um sistema numérico que incluía o conceito do zero.",
+"explicacao_incorreta": "A introdução do conceito do zero na matemática é uma das grandes contribuições da civilização Maia."
+},
+"E": {
+"texto": "A mumificação de seus mortos, especialmente dos imperadores.",
+"explicacao_incorreta": "A prática da mumificação era importante para os Incas como forma de preservar os corpos de seus governantes."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Na página 44, o texto sobre os Mixtecas informa: 'Eles também trabalharam com metais, principalmente com o ouro, e há vestígios de artigos produzidos com minerais, como o jade e a turquesa.'"
+},
+{
+"enunciado": "Qual era o idioma principal falado no Império Asteca, no qual grande parte dos escritos foi produzida?",
+"alternativas": {
+"A": {
+"texto": "Achi.",
+"explicacao_incorreta": "Achi é um idioma Maia."
+},
+"B": {
+"texto": "Quéchua.",
+"explicacao_incorreta": "Quéchua era o idioma oficial do Império Inca."
+},
+"C": {
+"texto": "Náuatle.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Zapoteca.",
+"explicacao_incorreta": "Zapoteca era o idioma de outro povo mesoamericano que habitava a região de Oaxaca antes dos Mixtecas."
+},
+"E": {
+"texto": "Espanhol.",
+"explicacao_incorreta": "O espanhol foi introduzido nas Américas pelos colonizadores europeus, após a conquista do Império Asteca."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 46 afirma: 'Grande parte dos escritos foi produzida em náuatle, idioma principal da sociedade asteca...'"
+},
+{
+"enunciado": "No topo da hierarquia social asteca, quem era o responsável pelos assuntos referentes à administração política, militar e religiosa?",
+"alternativas": {
+"A": {
+"texto": "O conselho de guerreiros.",
+"explicacao_incorreta": "Os líderes militares estavam em uma posição elevada, mas subordinados ao imperador."
+},
+"B": {
+"texto": "O imperador.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Os sacerdotes.",
+"explicacao_incorreta": "Os sacerdotes tinham grande poder, mas o imperador era a autoridade máxima que unia as esferas política, militar e religiosa."
+},
+"D": {
+"texto": "Os chefes dos calpulli.",
+"explicacao_incorreta": "Os calpulli eram as células sociais básicas, mas seus chefes estavam na base da estrutura de poder, subordinados ao poder central."
+},
+"E": {
+"texto": "Os comerciantes.",
+"explicacao_incorreta": "Os comerciantes eram um grupo importante, mas não ocupavam o topo da hierarquia política."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A página 51 explica a organização social asteca: 'No topo da hierarquia estava o imperador, responsável pelos assuntos referentes à administração política, militar e religiosa.'"
+},
+{
+"enunciado": "Nas sociedades antigas da Mesoamérica, existia um regime de escravidão. Quem eram os 'tlatlacotin' na sociedade asteca?",
+"alternativas": {
+"A": {
+"texto": "Prisioneiros de guerra que eram sempre sacrificados aos deuses.",
+"explicacao_incorreta": "Prisioneiros de guerra podiam ser sacrificados, mas os tlatlacotin eram outra categoria de escravos, geralmente por dívidas ou venda voluntária."
+},
+"B": {
+"texto": "Indivíduos da classe mais baixa que podiam cair em situação de escravidão por dívidas ou se vendiam voluntariamente.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Servos permanentes do imperador, que nasciam e morriam nessa condição.",
+"explicacao_incorreta": "A condição de tlacotin não era necessariamente permanente ou hereditária; eles se vendiam e podiam até mesmo ter bens."
+},
+"D": {
+"texto": "Estrangeiros capturados que eram forçados a trabalhar nas construções públicas.",
+"explicacao_incorreta": "A descrição dos tlatlacotin no texto enfatiza a origem interna, como dívidas ou venda voluntária, e não a captura de estrangeiros."
+},
+"E": {
+"texto": "Membros da nobreza que cometiam crimes e eram punidos com a escravidão.",
+"explicacao_incorreta": "O texto associa os tlatlacotin à 'classe mais baixa da sociedade asteca'."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A página 51 descreve os tlatlacotin: 'Os tlatlacotin, como eram chamados aqueles que integravam a classe mais baixa da sociedade asteca, podiam cair em situação de escravidão caso contraíssem dívidas ou se tornassem prisioneiros de guerra. Entretanto, havia aqueles que se vendiam voluntariamente a um senhor...'"
+},
+{
+"enunciado": "Qual era a principal diferença entre a organização política maia e a asteca?",
+"alternativas": {
+"A": {
+"texto": "Os Maias tinham um imperador, enquanto os Astecas eram governados por um conselho de sacerdotes.",
+"explicacao_incorreta": "A relação está invertida e incorreta. Os Astecas tinham um imperador (Tlatoani) e os Maias se organizavam em cidades-Estado descentralizadas."
+},
+"B": {
+"texto": "Os Maias eram formados por cidades-Estado independentes, enquanto os Astecas tinham um poder político centralizado na capital.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Ambas as sociedades eram impérios centralizados, mas a capital maia era Tikal e a asteca era Tenochtitlán.",
+"explicacao_incorreta": "Os Maias não formavam um império centralizado. Tikal era uma cidade-Estado importante, mas não a capital de um império unificado."
+},
+"D": {
+"texto": "Os Maias não tinham uma organização política definida, vivendo em tribos nômades, enquanto os Astecas construíram um grande império.",
+"explicacao_incorreta": "Os Maias tinham uma organização política complexa, baseada em cidades-Estado, e não eram nômades."
+},
+"E": {
+"texto": "Os Astecas se organizavam em 'ayllus' e os Maias em 'calpulli'.",
+"explicacao_incorreta": "Os 'ayllus' eram a base da sociedade Inca, e os 'calpulli' da sociedade Asteca. A organização maia era diferente."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A página 56 do livro texto faz uma comparação direta: 'Enquanto a sociedade maia era formada por um conjunto de cidades-Estado independentes entre si, a sociedade asteca mantinha o poder político centralizado nas mãos do líder da capital, o qual era responsável por comandar todo o Império.'"
+},
+{
+"enunciado": "O que eram os 'códices' mencionados no texto sobre a civilização Maia?",
+"alternativas": {
+"A": {
+"texto": "Um tipo de cerâmica utilizada em rituais religiosos.",
+"explicacao_incorreta": "Os códices não eram cerâmicas, mas sim um tipo de manuscrito ou livro."
+},
+"B": {
+"texto": "As pirâmides escalonadas que serviam como templos.",
+"explicacao_incorreta": "As pirâmides eram construções arquitetônicas, não os códices."
+},
+"C": {
+"texto": "Um sistema de contagem baseado em nós e cordas.",
+"explicacao_incorreta": "O sistema de contagem com cordas e nós era o quipu, utilizado pelos Incas."
+},
+"D": {
+"texto": "Livros ou manuscritos feitos em papel de casca de árvores, onde registravam sua história e conhecimentos.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "Estátuas de pedra que representavam seus deuses e governantes.",
+"explicacao_incorreta": "As estátuas eram parte de sua cultura material, mas os códices eram seus livros."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "A nota lateral na página 57, na seção 'Fique por dentro', explica: 'Códice: tipo de escrita que, na Antiguidade, consistia em um caderno formado por folhas de papiro ou pergaminho. No caso dos maias e dos astecas, eram feitos de papel de casca de árvores.'"
+},
+{
+"enunciado": "A sociedade asteca era altamente estratificada. Quem compunha a base dessa sociedade, responsável pela agricultura?",
+"alternativas": {
+"A": {
+"texto": "Os sacerdotes e os militares.",
+"explicacao_incorreta": "Sacerdotes e militares compunham a elite da sociedade asteca, logo abaixo do imperador."
+},
+"B": {
+"texto": "O imperador e sua família.",
+"explicacao_incorreta": "O imperador e sua família estavam no topo absoluto da hierarquia social."
+},
+"C": {
+"texto": "Os comerciantes e os artesãos.",
+"explicacao_incorreta": "Comerciantes e artesãos formavam uma camada intermediária, acima dos agricultores."
+},
+"D": {
+"texto": "Os agricultores, que se organizavam nos calpulli.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "Os escravos de guerra (tlatlacotin).",
+"explicacao_incorreta": "Os escravos estavam em uma condição inferior, mas a grande massa da população que sustentava a sociedade com a agricultura eram os camponeses ou agricultores."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "O texto da página 51 afirma: 'Como a maior parte da sociedade asteca era composta de agricultores, o governo permitia que eles se organizassem nos calpulli, células sociais básicas formadas por comunidades residenciais que pagavam tributos ao poder central e tinham direitos comuns sobre a terra.'"
+},
+{
+"enunciado": "Qual era a principal função dos sacrifícios humanos para os Astecas, segundo o texto?",
+"alternativas": {
+"A": {
+"texto": "Punir criminosos e inimigos políticos.",
+"explicacao_incorreta": "Embora prisioneiros fossem sacrificados, o propósito principal era religioso, e não apenas punitivo."
+},
+"B": {
+"texto": "Controlar o crescimento populacional do império.",
+"explicacao_incorreta": "O texto não menciona o controle populacional como motivação para os sacrifícios."
+},
+"C": {
+"texto": "Apaziguar a fúria dos deuses, responsáveis, segundo sua crença, pela manutenção da vida na Terra.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Oferecer mão de obra escrava para os deuses no além-vida.",
+"explicacao_incorreta": "A crença era de que o sacrifício aplacava os deuses e garantia a continuidade do mundo, não de enviar mão de obra."
+},
+"E": {
+"texto": "Demonstrar o poder militar do imperador para as cidades vizinhas.",
+"explicacao_incorreta": "Embora pudesse ter um efeito de intimidação, a justificativa apresentada no texto é fundamentalmente religiosa."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "Na página 49, o texto explica: 'Para os astecas, tais sacrifícios eram necessários para apaziguar a fúria dos deuses, responsáveis, segundo sua crença, pela manutenção da vida na Terra.'"
+},
+{
+"enunciado": "Os Astecas desenvolveram conhecimentos avançados em algumas áreas. Qual das alternativas abaixo descreve corretamente uma de suas realizações científicas mencionadas no texto?",
+"alternativas": {
+"A": {
+"texto": "Desenvolveram um dos mais complexos sistemas de calendários da América pré-colonial.",
+"explicacao_incorreta": null
+},
+"B": {
+"texto": "Inventaram a roda para uso em transporte e na agricultura.",
+"explicacao_incorreta": "As civilizações pré-colombianas, incluindo os Astecas, não utilizavam a roda para transporte ou tração."
+},
+"C": {
+"texto": "Dominaram a metalurgia do ferro para criar armas e ferramentas mais eficientes.",
+"explicacao_incorreta": "A metalurgia pré-colombiana se concentrava em metais como ouro, prata e cobre, mas não o ferro."
+},
+"D": {
+"texto": "Criaram um sistema de escrita alfabético, superior ao dos europeus.",
+"explicacao_incorreta": "A escrita asteca era pictográfica e ideográfica, não alfabética."
+},
+"E": {
+"texto": "Desenvolveram a navegação em alto-mar, explorando a costa do continente.",
+"explicacao_incorreta": "A civilização asteca era continental, baseada no planalto mexicano, sem tradição em navegação de longa distância."
+}
+},
+"respostaCorreta": "A",
+"justificativa": "O texto da página 52, ao falar do desenvolvimento científico, afirma: 'Foi graças a esse conhecimento que os astecas desenvolveram um dos calendários mais complexos da história da América pré-colonial...'"
+},
+{
+"enunciado": "O calendário asteca, descoberto em 1790, é uma peça de grande importância. Onde ele se encontra atualmente?",
+"alternativas": {
+"A": {
+"texto": "No Museu do Louvre, em Paris.",
+"explicacao_incorreta": "O calendário asteca, sendo um artefato da história do México, não se encontra no Louvre."
+},
+"B": {
+"texto": "No Museu Britânico, em Londres.",
+"explicacao_incorreta": "O calendário asteca não faz parte do acervo do Museu Britânico."
+},
+"C": {
+"texto": "No Museu Nacional de Antropologia do México.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "No Museu de História Natural, em Nova York.",
+"explicacao_incorreta": "O local de exibição do calendário é o principal museu de antropologia de seu país de origem, o México."
+},
+"E": {
+"texto": "Foi perdido durante a colonização espanhola.",
+"explicacao_incorreta": "O texto informa que o calendário foi descoberto em 1790 e indica sua localização atual."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A legenda da imagem na página 52 informa: 'Descoberto no México em 1790, o calendário asteca, que atualmente se encontra no Museu Nacional de Antropologia do México...'"
+},
+{
+"enunciado": "O que era o Tahuantinsuyu?",
+"alternativas": {
+"A": {
+"texto": "A capital do Império Asteca.",
+"explicacao_incorreta": "A capital do Império Asteca era Tenochtitlán."
+},
+"B": {
+"texto": "O nome que os Incas davam ao seu império, que significa 'Império das Quatro Regiões'.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Um dos calendários utilizados pelos Maias.",
+"explicacao_incorreta": "Os calendários maias eram o Tzolkin e o Haab."
+},
+"D": {
+"texto": "A principal divindade dos povos Mochicas.",
+"explicacao_incorreta": "A principal divindade Mochica era Ai-Apaec."
+},
+"E": {
+"texto": "O sistema de escrita dos povos andinos.",
+"explicacao_incorreta": "Tahuantinsuyu era o nome do império, não de um sistema de escrita."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Na página 54, o texto explica sobre a sociedade inca: '...era conhecida como Tahuantinsuyu, que significa 'Império das Quatro Regiões'.'"
+},
+{
+"enunciado": "Como os Incas superaram as dificuldades de construir e administrar um império em uma região de geografia acidentada como a Cordilheira dos Andes?",
+"alternativas": {
+"A": {
+"texto": "Desenvolvendo uma poderosa marinha para transporte e comunicação.",
+"explicacao_incorreta": "Sendo um império montanhoso, a solução logística dos Incas foram as estradas, e não uma marinha."
+},
+"B": {
+"texto": "Construindo uma vasta rede de estradas e pontes para conectar o território.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Limitando seu império apenas às áreas de planície e vale, evitando as montanhas.",
+"explicacao_incorreta": "O Império Inca se desenvolveu justamente na Cordilheira dos Andes, adaptando-se ao ambiente montanhoso."
+},
+"D": {
+"texto": "Adotando um sistema de cidades-Estado independentes para facilitar a administração.",
+"explicacao_incorreta": "Os Incas criaram um império centralizado e conectado, o oposto de um sistema de cidades-Estado independentes."
+},
+"E": {
+"texto": "Utilizando exclusivamente a comunicação por meio de sinais de fumaça.",
+"explicacao_incorreta": "Embora pudessem usar sinais, a principal infraestrutura de comunicação e transporte era a rede de estradas."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto da página 54 afirma: 'Mesmo diante dessas dificuldades geográficas, o povo inca foi capaz de modificar a natureza, estabelecer uma sociedade complexa e construir as cidades do mais extenso império da antiguidade americana... os incas construíram uma vasta rede de estradas para conectar o território, ligando montanhas, vales e o litoral.'"
+},
+{
+"enunciado": "Por que, segundo o texto da página 46, os sítios arqueológicos são importantes para quem estuda a cultura material das sociedades antigas?",
+"alternativas": {
+"A": {
+"texto": "Porque contêm apenas tesouros e objetos de ouro.",
+"explicacao_incorreta": "Os sítios arqueológicos contêm uma vasta gama de vestígios materiais (cerâmica, ferramentas, ossos, etc.), não apenas ouro."
+},
+"B": {
+"texto": "Porque são os únicos locais onde se encontram escritos traduzidos.",
+"explicacao_incorreta": "Muitos escritos, quando existem, são encontrados em sítios arqueológicos, mas nem sempre estão traduzidos, e os sítios fornecem muito mais do que apenas textos."
+},
+"C": {
+"texto": "Porque tanto as fontes materiais quanto as escritas que sobreviveram servem para informar como viviam, se relacionavam e se organizavam.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Porque provam que todas as sociedades antigas não desenvolveram a escrita.",
+"explicacao_incorreta": "O texto contradiz isso ao afirmar que muitas sociedades antigas desenvolveram escrita. Os sítios arqueológicos ajudam a estudar tanto as sociedades com escrita quanto as sem."
+},
+"E": {
+"texto": "Porque servem apenas como atrações turísticas, sem valor científico.",
+"explicacao_incorreta": "O texto enfatiza justamente o valor científico e histórico dos sítios arqueológicos como fonte de informação."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "A Atividade 3 da página 46 se baseia no texto que diz: 'Tanto as fontes materiais quanto as escritas que sobreviveram até os tempos atuais... servem para nos informar como viviam, se relacionavam e se organizavam os povos antigos do continente americano.'"
+},
+{
+"enunciado": "Qual a importância do estudo das culturas materiais de povos que não desenvolveram a escrita?",
+"alternativas": {
+"A": {
+"texto": "Nenhuma, pois sem a escrita é impossível conhecer o passado desses povos.",
+"explicacao_incorreta": "A cultura material (objetos, construções, arte) é uma fonte fundamental de informação sobre povos sem escrita."
+},
+"B": {
+"texto": "A cultura material, como cerâmicas e arte, se torna a principal fonte de informação sobre seus modos de vida.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "É importante apenas para saber quais tecnologias eles não possuíam.",
+"explicacao_incorreta": "O estudo da cultura material revela muito mais do que apenas as ausências; informa sobre economia, organização social, crenças, etc."
+},
+"D": {
+"texto": "Serve apenas para confirmar as informações dos relatos dos colonizadores europeus.",
+"explicacao_incorreta": "A cultura material oferece uma visão própria desses povos, que pode complementar, corrigir ou até mesmo contradizer os relatos dos colonizadores."
+},
+"E": {
+"texto": "Sua importância é secundária, pois a tradição oral é sempre mais confiável.",
+"explicacao_incorreta": "A cultura material e a tradição oral são fontes complementares. A cultura material oferece evidências físicas que a tradição oral não fornece."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto da página 44, na seção 'Cultura material nas antigas sociedades americanas', afirma: 'Como grande parte das sociedades americanas antigas não desenvolveu a escrita, os artigos que produziam (fabricados com cerâmica, argila e ouro, por exemplo) se tornam a principal fonte de informação sobre seus modos de vida.'"
+},
+{
+"enunciado": "A sociedade Maia atingiu seu apogeu entre meados de 250 d.C. e 900 d.C. O que caracterizou esse período?",
+"alternativas": {
+"A": {
+"texto": "O abandono completo de suas cidades e o fim de sua cultura.",
+"explicacao_incorreta": "O abandono de algumas cidades ocorreu APÓS esse período. O período de apogeu foi de grande prosperidade."
+},
+"B": {
+"texto": "A unificação de todas as cidades-Estado sob um único imperador.",
+"explicacao_incorreta": "A característica política dos Maias foi a descentralização em cidades-Estado, que se manteve durante o apogeu."
+},
+"C": {
+"texto": "Um longo período de prosperidade e desenvolvimento grandioso de suas cidades.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "A chegada dos europeus e o início do processo de colonização.",
+"explicacao_incorreta": "A chegada dos europeus ocorreu séculos depois, no final do século XV."
+},
+"E": {
+"texto": "Uma longa seca que dificultou a produção agrícola e levou ao declínio imediato.",
+"explicacao_incorreta": "A seca é apontada como uma das possíveis causas do declínio APÓS o período de apogeu, não durante ele."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 55 descreve o apogeu maia: '...essas cidades prosperaram, tendo vivido um longo período de apogeu até próximo de 900 d.C... Desde que se estabeleceram em suas cidades, elas as desenvolveram de modo que se tornassem grandiosas.'"
+},
+{
+"enunciado": "Qual era a composição da sociedade maia, em termos de grupos sociais?",
+"alternativas": {
+"A": {
+"texto": "Era uma sociedade igualitária, composta apenas por camponeses e artesãos.",
+"explicacao_incorreta": "A sociedade maia era hierarquizada, com diferentes grupos sociais, incluindo uma elite governante."
+},
+"B": {
+"texto": "Apenas o imperador e sua família no topo, e o restante da população na base.",
+"explicacao_incorreta": "Essa simplificação não corresponde à estrutura descrita, que incluía sacerdotes, chefes de guerra, camponeses, artesãos e escravizados."
+},
+"C": {
+"texto": "Composta por camponeses, artesãos, escravizados e, no topo, uma elite formada pelo soberano, seus conselheiros, sacerdotes e chefes de guerra.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Dividida em duas classes: os guerreiros, que governavam, e os comerciantes, que sustentavam a economia.",
+"explicacao_incorreta": "A estrutura social era mais complexa, incluindo outros grupos fundamentais como os camponeses e sacerdotes."
+},
+"E": {
+"texto": "Organizada em calpulli, onde todos os membros tinham o mesmo status social.",
+"explicacao_incorreta": "Calpulli é uma unidade social asteca, e a sociedade maia era estratificada, não igualitária."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 53, no tópico 'Sociedade maia', descreve a organização: 'A maioria dos demais grupos da sociedade maia eram compostos de camponeses, artesãos e escravizados. O poder político, por sua vez, era exercido por um soberano, que, por sua vez, era auxiliado por um conselho de sacerdotes e pelos chefes de guerra.'"
+},
+{
+"enunciado": "Os povos Astecas não formaram um império unificado desde o início. Eles eram formados por grupos que falavam idiomas semelhantes. Qual era o poder político que eles desenvolveram?",
+"alternativas": {
+"A": {
+"texto": "Um império unificado, centralizado na figura de um único governante.",
+"explicacao_incorreta": null
+},
+"B": {
+"texto": "Um sistema de cidades-Estado independentes, como os Maias.",
+"explicacao_incorreta": "Ao contrário dos Maias, os Astecas centralizaram o poder político."
+},
+"C": {
+"texto": "Uma democracia onde todos os cidadãos participavam das decisões.",
+"explicacao_incorreta": "A sociedade asteca era uma monarquia teocrática e hierarquizada, não uma democracia."
+},
+"D": {
+"texto": "Um governo liderado por um conselho de comerciantes.",
+"explicacao_incorreta": "O poder era exercido por um imperador com funções políticas, militares e religiosas."
+},
+"E": {
+"texto": "Não tinham um poder político definido, vivendo em tribos nômades.",
+"explicacao_incorreta": "Os Astecas estabeleceram um império complexo e sedentário, com uma estrutura de poder bem definida."
+}
+},
+"respostaCorreta": "A",
+"justificativa": "A página 53 afirma: 'Diferentemente dos astecas, os maias não formaram um império unificado. O território maia era composto de grupos que falavam idiomas semelhantes e que desenvolveram centros urbanos independentes uns dos outros...'. Por contraste, e confirmado em outras páginas, os Astecas formaram um império com poder centralizado."
+},
+{
+"enunciado": "Em que consistiam as trocas comerciais entre as cidades-Estado maias e outros grupos da Mesoamérica?",
+"alternativas": {
+"A": {
+"texto": "Apenas na troca de alimentos básicos, como milho e feijão.",
+"explicacao_incorreta": "As trocas iam além de alimentos básicos, envolvendo produtos de luxo e matérias-primas."
+},
+"B": {
+"texto": "Envolviam pedras preciosas, peles de animais, tecidos e até mesmo escravizados.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Eram baseadas em uma moeda de ouro e prata, como na Europa.",
+"explicacao_incorreta": "O comércio era baseado principalmente no escambo (troca de produtos), embora sementes de cacau pudessem ser usadas como moeda."
+},
+"D": {
+"texto": "Consistiam na troca de tecnologias, como a escrita e o calendário.",
+"explicacao_incorreta": "Embora o intercâmbio cultural ocorresse, o texto descreve as trocas comerciais em termos de mercadorias e pessoas."
+},
+"E": {
+"texto": "Não existiam trocas comerciais, pois cada cidade-Estado era autossuficiente.",
+"explicacao_incorreta": "O texto afirma explicitamente que ocorriam trocas de mercadorias entre as cidades e outros grupos."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "Na página 57, o texto descreve a economia maia: 'As trocas de mercadorias entre as cidades-Estado maias e os demais grupos da Mesoamérica envolviam pedras preciosas, peles de animais, tecidos e até mesmo escravizados.'"
+},
+{
+"enunciado": "Qual foi a principal causa do declínio da civilização Asteca, segundo os textos?",
+"alternativas": {
+"A": {
+"texto": "Uma série de desastres naturais que destruíram sua capital.",
+"explicacao_incorreta": "O declínio não foi causado por desastres naturais, mas pela chegada dos europeus."
+},
+"B": {
+"texto": "A conquista pelos espanhóis, que se aliaram a povos inimigos dos Astecas.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Uma guerra civil entre as cidades da Tríplice Aliança.",
+"explicacao_incorreta": "Embora houvesse rivalidades, a causa final do colapso foi a invasão externa."
+},
+"D": {
+"texto": "O esgotamento do solo agrícola, que levou a uma fome generalizada.",
+"explicacao_incorreta": "O texto não aponta o esgotamento do solo como a causa do colapso, mas sim a conquista."
+},
+"E": {
+"texto": "Uma epidemia que dizimou a população antes da chegada dos europeus.",
+"explicacao_incorreta": "As epidemias (como a varíola) foram devastadoras, mas foram trazidas pelos europeus e ocorreram durante o processo de conquista."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto da página 56 aponta: 'No século XVI, quando conquistadores europeus chegaram ao Império Asteca, encontraram uma sociedade em plena expansão... Dessa forma, os conquistadores utilizaram-se dos conflitos próprios da interação social desses grupos para desestabilizar o poderio asteca.'"
+},
+{
+"enunciado": "A civilização Inca desenvolveu-se em qual região da América do Sul?",
+"alternativas": {
+"A": {
+"texto": "Na Bacia Amazônica, aproveitando os recursos da floresta tropical.",
+"explicacao_incorreta": "A civilização Inca se estabeleceu na região montanhosa dos Andes, não na Bacia Amazônica."
+},
+"B": {
+"texto": "Na costa oeste do continente, na Cordilheira dos Andes.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "No pampa argentino, dedicando-se à criação de gado.",
+"explicacao_incorreta": "Os Incas se desenvolveram nos Andes, e sua economia era baseada na agricultura em terraços, não na pecuária extensiva dos pampas."
+},
+"D": {
+"texto": "Na península de Iucatã, junto com os Maias.",
+"explicacao_incorreta": "A península de Iucatã, na Mesoamérica, foi o centro da civilização Maia, não Inca."
+},
+"E": {
+"texto": "No litoral brasileiro, com foco na pesca e no comércio marítimo.",
+"explicacao_incorreta": "O Império Inca localizava-se na costa oeste da América do Sul, abrangendo países como Peru, Equador e Chile, e não o Brasil."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A página 54 afirma: 'A sociedade inca se desenvolveu na costa oeste da América do Sul, na cordilheira dos Andes.'"
+},
+{
+"enunciado": "Qual era a visão dos Incas sobre seu imperador, o Sapa Inca?",
+"alternativas": {
+"A": {
+"texto": "Ele era um líder militar eleito pelos guerreiros mais corajosos.",
+"explicacao_incorreta": "O Sapa Inca não era eleito; ele era considerado uma divindade e seu poder era hereditário."
+},
+"B": {
+"texto": "Ele era visto como uma representação divina na Terra, o 'filho do Sol'.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Ele era apenas um administrador, sem poder religioso.",
+"explicacao_incorreta": "O Sapa Inca concentrava poder político e religioso, sendo considerado uma divindade."
+},
+"D": {
+"texto": "Ele era um chefe temporário, que governava apenas em tempos de guerra.",
+"explicacao_incorreta": "O Sapa Inca era o governante supremo e permanente do império."
+},
+"E": {
+"texto": "Ele era considerado um igual entre os chefes das comunidades (curacas).",
+"explicacao_incorreta": "O Sapa Inca estava no topo absoluto da hierarquia, muito acima dos curacas."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O texto da página 54 descreve o Sapa Inca: '...cujo significado é 'filho do Sol'. Ele era considerado uma representação divina na Terra e tinha a responsabilidade de ditar os rumos do Império.'"
+},
+{
+"enunciado": "Os povos Mochicas, que se desenvolveram na região do atual Peru, utilizavam um material específico para a irrigação de suas terras. Qual era?",
+"alternativas": {
+"A": {
+"texto": "Tubulações de pedra.",
+"explicacao_incorreta": "O texto não especifica o uso de tubulações de pedra."
+},
+"B": {
+"texto": "Canais feitos com argila.",
+"explicacao_incorreta": "A argila é mencionada como material para artigos, mas não para os canais de irrigação."
+},
+"C": {
+"texto": "Utilizavam os rios, sem necessidade de irrigação artificial.",
+"explicacao_incorreta": "Os Mochicas, assim como outros povos da região, desenvolveram técnicas de irrigação para a agricultura."
+},
+"D": {
+"texto": "Os textos não especificam o material, apenas que desenvolveram obras hidráulicas.",
+"explicacao_incorreta": "Esta é uma afirmação correta sobre os Chimus, mas o texto sobre os Mochicas menciona o uso de fertilizantes."
+},
+"E": {
+"texto": "Fertilizantes como o guano.",
+"explicacao_incorreta": null
+}
+},
+"respostaCorreta": "E",
+"justificativa": "Sobre os Mochicas, é mencionado: 'Para auxiliar na irrigação de suas terras, foi utilizado o guano.'"
+},
+{
+"enunciado": "Qual o significado da palavra 'exímio', utilizada no texto sobre o desenvolvimento científico dos Astecas?",
+"alternativas": {
+"A": {
+"texto": "Que é muito antigo ou ultrapassado.",
+"explicacao_incorreta": "'Exímio' se refere a uma qualidade de excelência, não à idade."
+},
+"B": {
+"texto": "Que é muito bom ou excelente em algo.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Que tem pouco conhecimento sobre um assunto.",
+"explicacao_incorreta": "É o oposto do significado; 'exímio' indica grande habilidade."
+},
+"D": {
+"texto": "Que é raro ou difícil de encontrar.",
+"explicacao_incorreta": "Embora algo exímio possa ser raro, o significado principal é de alta qualidade."
+},
+"E": {
+"texto": "Que é muito grande em tamanho.",
+"explicacao_incorreta": "O termo se refere à qualidade, não às dimensões físicas."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "A definição de 'Exímio' é: 'Que é muito bom ou excelente em algo.'"
+},
+{
+"enunciado": "Como os artesãos astecas eram vistos na sociedade?",
+"alternativas": {
+"A": {
+"texto": "Eram a classe mais baixa, considerados servos.",
+"explicacao_incorreta": "Os artesãos estavam acima dos agricultores na hierarquia social."
+},
+"B": {
+"texto": "Eram considerados parte da nobreza, com poder político.",
+"explicacao_incorreta": "Eles não faziam parte da alta nobreza, mas eram um grupo respeitado."
+},
+"C": {
+"texto": "Eram habilidosos em diversas áreas e suas criações eram comercializadas dentro e fora do império.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Eram exclusivamente estrangeiros, trazidos de povos conquistados.",
+"explicacao_incorreta": "O texto não sugere que os artesãos eram estrangeiros, mas sim uma parte integrante da sociedade asteca."
+},
+"E": {
+"texto": "Eram obrigados a trabalhar apenas para o imperador, sem poder comercializar suas criações.",
+"explicacao_incorreta": "O texto afirma que suas criações eram comercializadas dentro e fora do império."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "'Os artesãos eram habilidosos em diversas áreas, como cerâmica, tecelagem, joalheria e escultura, e suas criações eram comercializadas dentro e fora do império.'"
+},
+{
+"enunciado": "O que o texto diz sobre a persistência da cultura Maia nos dias de hoje?",
+"alternativas": {
+"A": {
+"texto": "A cultura maia desapareceu completamente após a chegada dos europeus.",
+"explicacao_incorreta": "O texto afirma explicitamente que a cultura maia não desapareceu."
+},
+"B": {
+"texto": "Vários de seus idiomas continuam a ser falados ainda hoje em diversas regiões do México.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Apenas as ruínas de suas cidades sobreviveram, sem nenhum descendente vivo.",
+"explicacao_incorreta": "O texto menciona que descendentes dos maias ainda vivem e mantêm suas tradições."
+},
+"D": {
+"texto": "A cultura maia só é preservada em museus fora da América Central.",
+"explicacao_incorreta": "A cultura maia persiste nas comunidades locais, através de seus descendentes."
+},
+"E": {
+"texto": "Todos os descendentes dos maias foram convertidos ao cristianismo e abandonaram completamente suas tradições.",
+"explicacao_incorreta": "O texto ressalta a resistência e a continuação de suas tradições e idiomas."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "'A cultura maia não desapareceu: vários de seus idiomas continuam sendo falados ainda hoje em diversas regiões do México.'"
+},
+{
+"enunciado": "Como os Maias elaboraram seu complexo sistema de escrita?",
+"alternativas": {
+"A": {
+"texto": "Eles adotaram o alfabeto latino dos espanhóis.",
+"explicacao_incorreta": "O sistema de escrita maia foi desenvolvido séculos antes da chegada dos espanhóis e era hieroglífico, não alfabético."
+},
+"B": {
+"texto": "Eles usavam um sistema de nós em cordas chamado quipu.",
+"explicacao_incorreta": "O quipu era um sistema de registro dos Incas, não dos Maias."
+},
+"C": {
+"texto": "Eles combinaram símbolos hieroglíficos comparáveis aos do Egito antigo.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Eles não possuíam um sistema de escrita, apenas tradição oral.",
+"explicacao_incorreta": "O texto afirma claramente que os povos maias elaboraram um complexo sistema de escrita."
+},
+"E": {
+"texto": "Eles usavam uma escrita pictográfica simples, incapaz de expressar ideias complexas.",
+"explicacao_incorreta": "O sistema de escrita maia era complexo e foi totalmente decifrado apenas na segunda metade do século XX."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "'Os povos maias elaboraram, ainda, um complexo sistema de escrita com símbolos hieroglíficos, comparáveis àqueles desenvolvidos pelos egípcios antigos.'"
+},
+{
+"enunciado": "Quando o sistema de escrita maia foi totalmente decifrado?",
+"alternativas": {
+"A": {
+"texto": "Logo após a chegada dos espanhóis no século XVI.",
+"explicacao_incorreta": "Os espanhóis, na verdade, destruíram muitos dos escritos maias (códices), e não os decifraram."
+},
+"B": {
+"texto": "Durante o apogeu da civilização maia, por volta de 800 d.C.",
+"explicacao_incorreta": "A decifração é um processo moderno, realizado por pesquisadores e historiadores."
+},
+"C": {
+"texto": "No século XIX, por exploradores europeus.",
+"explicacao_incorreta": "A decifração completa ocorreu mais tarde, no século XX."
+},
+"D": {
+"texto": "Na segunda metade do século XX.",
+"explicacao_incorreta": null
+},
+"E": {
+"texto": "Ainda não foi totalmente decifrado.",
+"explicacao_incorreta": "O texto afirma que o sistema 'foi totalmente decifrado na segunda metade do século XX'."
+}
+},
+"respostaCorreta": "D",
+"justificativa": "O texto na página 57 informa: 'Esse sistema só foi totalmente decifrado na segunda metade do século XX...'"
+},
+{
+"enunciado": "Como era a organização social da civilização Mochica?",
+"alternativas": {
+"A": {
+"texto": "Era uma sociedade igualitária, sem divisões de classes.",
+"explicacao_incorreta": "O texto indica a existência de uma hierarquia social, com representações de pessoas que se assemelham a reis e nobres."
+},
+"B": {
+"texto": "Era dividida em cidades-Estado, cada uma governada por um comerciante.",
+"explicacao_incorreta": "A organização em cidades-Estado é mais característica dos Maias, e o poder Mochica era exercido por uma elite, não por comerciantes."
+},
+"C": {
+"texto": "Indicava a existência de uma hierarquia social, com representações de pessoas que se assemelham a reis e nobres.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Era baseada em uma democracia direta, onde todos os cidadãos votavam.",
+"explicacao_incorreta": "Não há evidências de democracia direta; ao contrário, as representações apontam para uma sociedade estratificada."
+},
+"E": {
+"texto": "Era um império unificado sob o comando de um único imperador, o Sapa Inca.",
+"explicacao_incorreta": "Sapa Inca era o título do governante Inca. Os Mochicas eram uma civilização anterior e distinta."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto sobre os Mochicas na página 44 diz: 'Em suas representações, foram encontrados vestígios de pessoas que se assemelham a reis e nobres, indicando a existência de uma hierarquia social.'"
+},
+{
+"enunciado": "O que é 'Ameríndio', segundo o glossário?",
+"alternativas": {
+"A": {
+"texto": "Qualquer pessoa que nasce no continente americano.",
+"explicacao_incorreta": "O termo é específico para os povos nativos, não para todos os nascidos na América."
+},
+"B": {
+"texto": "Denominação para os povos originários da América.",
+"explicacao_incorreta": null
+},
+"C": {
+"texto": "Um descendente de europeus nascido na América.",
+"explicacao_incorreta": "Descendentes de europeus nascidos na América eram chamados de 'criollos' no período colonial espanhol. 'Ameríndio' refere-se aos povos indígenas."
+},
+"D": {
+"texto": "Um estilo de arte produzido pelos Maias e Astecas.",
+"explicacao_incorreta": "Ameríndio é uma denominação para pessoas, não para um estilo de arte."
+},
+"E": {
+"texto": "O idioma comum falado por todos os povos pré-colombianos.",
+"explicacao_incorreta": "Não existia um idioma comum; 'ameríndio' refere-se aos povos."
+}
+},
+"respostaCorreta": "B",
+"justificativa": "O glossário da página 55 define 'Ameríndio': 'denominação dada aos povos originários do continente americano.'"
+},
+{
+"enunciado": "Qual era a função principal das grandes obras arquitetônicas dos Astecas, como templos e pirâmides?",
+"alternativas": {
+"A": {
+"texto": "Servir como moradia para toda a população da cidade.",
+"explicacao_incorreta": "Essas grandes construções tinham função religiosa e política, não residencial para a população em geral."
+},
+"B": {
+"texto": "Atuar como mercados para o comércio de mercadorias.",
+"explicacao_incorreta": "Os mercados, como o de Tlatelolco, eram espaços abertos ou edifícios específicos, mas não as grandes pirâmides e templos."
+},
+"C": {
+"texto": "Tinham um caráter ritualístico e serviam aos interesses do imperador e da fé do povo.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Serem fortalezas militares para a defesa da capital Tenochtitlán.",
+"explicacao_incorreta": "Embora a cidade fosse protegida, a função primária das pirâmides e templos era religiosa."
+},
+"E": {
+"texto": "Funcionarem como observatórios astronômicos para prever o clima.",
+"explicacao_incorreta": "Embora a astronomia fosse importante e pudesse estar ligada aos templos, seu caráter principal era ritualístico e religioso."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O texto da página 52 afirma: 'Seus grandiosos templos, pirâmides e obras arquitetônicas tinham caráter ritualístico e serviam aos interesses do imperador, principal representante da fé do povo.'"
+},
+{
+"enunciado": "Os Incas não desenvolveram um sistema de escrita como os Maias ou Astecas. Que método eles utilizavam para registrar informações e contabilidade?",
+"alternativas": {
+"A": {
+"texto": "Códices de papel de casca de árvore.",
+"explicacao_incorreta": "Os códices eram utilizados por Maias e Astecas."
+},
+"B": {
+"texto": "Hieróglifos gravados em pedra.",
+"explicacao_incorreta": "A escrita hieroglífica era característica dos Maias."
+},
+"C": {
+"texto": "O Quipu, um sistema de cordas com nós.",
+"explicacao_incorreta": "Embora não mencionado nos trechos das imagens, o Quipu é o conhecido sistema de registro Inca, diferenciando-os dos Maias e Astecas. A falta de um sistema de escrita formal é um ponto chave de diferenciação."
+},
+"D": {
+"texto": "Uma escrita pictográfica em peles de animais.",
+"explicacao_incorreta": "A escrita pictográfica era utilizada por outros povos, como os Astecas."
+},
+"E": {
+"texto": "Eles não tinham nenhum método de registro, dependendo apenas da memória.",
+"explicacao_incorreta": "Os Incas tinham um método sofisticado de registro, o Quipu, para administrar seu vasto império."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "Embora as imagens não mostrem um texto sobre o quipu, a questão se baseia no conhecimento geral que diferencia as civilizações apresentadas. Os textos mencionam a escrita Maia e Asteca, e a ausência de menção a uma escrita Inca formal, o que leva à conclusão de que utilizavam outro método, historicamente conhecido como quipu. A Atividade 4 da página 46, ao perguntar sobre a cultura material de povos sem escrita, direciona para essa reflexão."
+},
+{
+"enunciado": "A sociedade Inca era hierarquizada. Qual era o nome da unidade social básica, formada por comunidades de parentesco que dividiam terras e trabalho?",
+"alternativas": {
+"A": {
+"texto": "Calpulli.",
+"explicacao_incorreta": "Calpulli era a unidade social básica da sociedade Asteca."
+},
+"B": {
+"texto": "Cidade-Estado.",
+"explicacao_incorreta": "Cidade-Estado era a forma de organização política dos Maias, não uma unidade social de parentesco."
+},
+"C": {
+"texto": "Ayllu.",
+"explicacao_incorreta": null
+},
+"D": {
+"texto": "Chinampa.",
+"explicacao_incorreta": "Chinampa era uma técnica agrícola (jardim flutuante) utilizada pelos Astecas."
+},
+"E": {
+"texto": "Códice.",
+"explicacao_incorreta": "Códice era um tipo de livro ou manuscrito maia ou asteca."
+}
+},
+"respostaCorreta": "C",
+"justificativa": "O conhecimento geral sobre os Incas, contextualizado pelos textos, aponta o Ayllu como sua célula social. O texto da página 51 descreve o 'calpulli' asteca, diferenciando-o. O estudo comparativo das civilizações no capítulo leva à identificação do Ayllu como a unidade Inca correspondente."
+}
+]

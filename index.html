@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulado de História</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <section id="inicio">
+            <h1>Simulado de História - 6º Ano </h1>
+            <p>Escolha o número de questões que pretende responder (de 1 a 50):</p>
+            <input type="number" id="numQuestoes" min="1" max="50" value="10">
+            <button id="iniciarTeste">Iniciar Teste</button>
+        </section>
+
+        <section id="questionario" style="display: none;">
+            <h2 id="numeroQuestao">Questão 1</h2>
+            <div id="contador"></div>
+            <p id="enunciado"></p>
+            <form id="formularioRespostas">
+                <label><input type="radio" name="resposta" value="A"> A - <span id="alternativaA"></span></label><br>
+                <label><input type="radio" name="resposta" value="B"> B - <span id="alternativaB"></span></label><br>
+                <label><input type="radio" name="resposta" value="C"> C - <span id="alternativaC"></span></label><br>
+                <label><input type="radio" name="resposta" value="D"> D - <span id="alternativaD"></span></label><br>
+                <label><input type="radio" name="resposta" value="E"> E - <span id="alternativaE"></span></label><br>
+                <button type="submit" id="proximaQuestaoBtn">Próxima</button>
+            </form>
+        </section>
+
+        <section id="resultados" style="display: none;">
+            <h2>Resultados</h2>
+            <div id="listaResultados"></div>
+            <button onclick="location.reload()">Recomeçar</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
